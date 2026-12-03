@@ -1,6 +1,6 @@
 #Hotel Finderr : Hotel List Page(CRUD)
 
-A Full-Stack hotel lidting app:REact + Redux frontend, Node.js + Express + PostgreSQL backend.
+A Full-Stack hotel lidting app:React + Redux frontend, Node.js + Express + PostgreSQL backend.
 
 ## Features
 - Add / Edit hotel with one reusable form(image upload with preview, validation)
