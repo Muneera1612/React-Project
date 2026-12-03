@@ -1,6 +1,6 @@
---Sample data for testing .Run it only on a fresh database:
+--Sample data for testing .Run it only on a fresh database.
 --it clears the table first.
-TRUNCATE TABBLE hotels RESTART IDENTITY;
+TRUNCATE TABLE hotels RESTART IDENTITY;
 INSERT INTO hotels (title, description, image_path, latitude, longitude, price) VALUES
 ('Taj Lake Palace', 'Comfortable rooms, friendly staff and easy access to local attractions. Free Wi-Fi and breakfast included.', 'https://picsum.photos/seed/hotel1/600/400', 24.5764, 73.6803, 28450),
 ('Marine Drive Residency', 'Comfortable rooms, friendly staff and easy access to local attractions. Free Wi-Fi and breakfast included.', 'https://picsum.photos/seed/hotel2/600/400', 18.9442, 72.8238, 9800),

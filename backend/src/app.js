@@ -5,7 +5,10 @@ import { UPLOAD_DIR } from './config/paths.js';
 
 
 const app=express();
-app.use(cors());
+app.use(cors({
+    origin:process.env.CORS_ORIGIN ? process.env.CORS_ORIGIN.split(','):true,
+})
+);
 app.use(express.json());
 app.use('/uploads',express.static(UPLOAD_DIR));
 app.get('/api/health',(req,res)=>{
